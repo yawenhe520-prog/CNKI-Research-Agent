@@ -18,7 +18,7 @@ Literature discovery often spans repeated searches, journal-category checks, imp
 
 “Agent” here means a deterministic workflow that coordinates browser operations, structured state, screening rules, and human checkpoints. **The current version uses no LLM, paid API, automatic keyword generation, or semantic embedding model.** Its relevance score is a lexical heuristic, not an assessment of scientific quality.
 
-此处的“Agent”指协调浏览器操作、结构化状态、筛选规则及人工确认点的确定性工作流。**当前版本不使用大语言模型、付费 API、自动关键词生成或语义向量模型。**相关性评分基于词汇匹配，不能用于判断论文的学术质量。
+此处的“Agent”指协调浏览器操作、结构化状态、筛选规则及人工确认点的确定性工作流。**当前版本不使用大语言模型、付费 API、自动关键词生成或语义向量模型**。相关性评分基于词汇匹配，不能用于判断论文的学术质量。
 
 ## 2. Implemented capabilities / 已实现功能
 
@@ -257,7 +257,7 @@ python agent.py download --search-id 'SEARCH_ID'
 
 Before download, open `outputs/searches/SEARCH_ID/download_selection.xlsx`, inspect the `Download_Selection` sheet, and set `selected` to literal `TRUE` or `FALSE`. **A newly generated selection workbook initially selects all qualified papers.** Deselect unwanted records, save and close the workbook, then review the terminal confirmation. Selection changes in `literature.xlsx` or `filter_report.xlsx` do not authorize downloads. `export` refreshes exports without searching and can create a missing selection workbook for an older task.
 
-下载前打开 `outputs/searches/SEARCH_ID/download_selection.xlsx`，检查 `Download_Selection` 工作表，将 `selected` 设置为字面值 `TRUE` 或 `FALSE`。**新生成的下载选择表默认选中全部合格论文。**请取消不需要的条目，保存并关闭表格，再核对终端确认信息。修改 `literature.xlsx` 或 `filter_report.xlsx` 不会改变下载授权。`export` 无需重新检索即可刷新导出，并可为旧任务补建下载选择表。
+下载前打开 `outputs/searches/SEARCH_ID/download_selection.xlsx`，检查 `Download_Selection` 工作表，将 `selected` 设置为字面值 `TRUE` 或 `FALSE`。**新生成的下载选择表默认选中全部合格论文**。请取消不需要的条目，保存并关闭表格，再核对终端确认信息。修改 `literature.xlsx` 或 `filter_report.xlsx` 不会改变下载授权。`export` 无需重新检索即可刷新导出，并可为旧任务补建下载选择表。
 
 Download dry-run still accesses the browser and inspects current download entries; it does not click download controls or acquire paper files. Actual downloads are sequential. PDF is preferred; CAJ is considered only when no visible PDF entry exists. A failed PDF does not automatically trigger CAJ replacement. No conversion or decryption is performed.
 

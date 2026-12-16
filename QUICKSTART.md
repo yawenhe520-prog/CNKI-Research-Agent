@@ -31,7 +31,7 @@ Search remains interactive: confirm filters and the displayed query. Keep the di
 
 Before downloading, open `outputs/searches/SEARCH_ID/download_selection.xlsx` and review literal `TRUE` / `FALSE` values in the `selected` column of `Download_Selection`. **New workbooks initially select every qualified paper.** Deselect unwanted rows, save and close the workbook, then confirm the terminal summary. Other workbooks do not control download selection.
 
-下载前检查 `download_selection.xlsx` 中 `Download_Selection` 表的 `selected` 列，使用字面值 `TRUE`／`FALSE`。**新表默认选中全部合格论文。**取消不需要的条目，保存并关闭表格，再确认终端摘要；其他工作簿不控制下载选择。
+下载前检查 `download_selection.xlsx` 中 `Download_Selection` 表的 `selected` 列，使用字面值 `TRUE`／`FALSE`。**新表默认选中全部合格论文**。取消不需要的条目，保存并关闭表格，再确认终端摘要；其他工作簿不控制下载选择。
 
 ```bash
 python agent.py download --dry-run --search-id 'SEARCH_ID'
