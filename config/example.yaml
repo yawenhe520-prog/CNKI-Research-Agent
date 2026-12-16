@@ -1,0 +1,8 @@
+# macOS: start the dedicated stable Chrome once with python agent.py browser-start
+browser_mode: external_cdp
+# Used only in the optional browser_mode: playwright fallback.
+browser_engine: chromium
+search_url: https://kns.cnki.net/starter/advanced
+timeout_ms: 30000
+request_delay_seconds: 3
+default_max_results: 100

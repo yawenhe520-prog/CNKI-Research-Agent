@@ -1,0 +1,73 @@
+.venv/
+__pycache__/
+.pytest_cache/
+*.py[cod]
+.DS_Store
+# Private runtime data, including profiles, session backups and library.
+/data/
+/logs/
+output/
+outputs/
+work/
+debug/
+
+# Generated source backups are kept locally, not committed.
+/releases/
+
+# Credentials or downloaded papers outside the runtime directories.
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+cookies.json
+cookies.txt
+tokens.json
+token.json
+browser_state.json
+*_browser_state.json
+session_state.json
+storage_state.json
+auth_state.json
+authentication_state.json
+*.pdf
+*.PDF
+*.caj
+*.CAJ
+*.kdh
+*.KDH
+*.nh
+*.NH
+
+# Other local environments, editor files, and build caches.
+venv/
+env/
+.conda/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.idea/
+.vscode/
+*.swp
+*.swo
+*.log
+# Private metadata and browser state, including backups/alternate locations.
+*.db
+*.sqlite
+*.sqlite3
+*.har
+*.crdownload
+*.part
+*.bak
+*profile*/
+*session*.json
+*storage*state*.json
+*cookie*.json
+*cookie*.txt
+# Local credentials/configuration; only sanitized YAML examples are tracked.
+config/local.*
+config/private.*
+credentials.*
+secrets.*
